@@ -1,5 +1,8 @@
 # Purpose
 With self driving cars and autonomous vehicles becoming more and more of a reality, many consumers and companies are finding out that a seamless experience does not exist yet. That is, the AI algorithms used to power many autonomous systems, have yet to be perfected. However, there is a new concern for autonomous vehicle companies besides AI imperfection. After realizing that some driver attention is required to operate an autonomous vehicle, many companies have tried to add in countermeasures to ensure that in case there is a malfunction with the AI, a driver can quickly step in and take the reins. Companies such as Tesla try testing for driver attention by measuring the weight and forces applied to steering wheels. An absence of such force, indicates that the driver does not have their hands on the wheel and thus is not paying attention to neither the vehicle nor the road.
 
-## The Problem
-Unfortunately, to the dismay of Tesla and other autonomous vehicle companies, many consumers have figured out to game such driver attention models. In the case of Tesla vehicles, drivers have simply attached weights to their steering wheels tricking the systems in thinking that a driver has his or her hands on the steering wheel.     
+# The Problem
+Unfortunately, to the dismay of Tesla and other autonomous vehicle companies, many consumers have figured out to game such driver attention models. In the case of Tesla vehicles, drivers have simply attached weights to their steering wheels tricking the systems in thinking that a driver has his or her hands on the steering wheel. The consequences of performing such actions could result in a legal lawsuit and in the worst case, a potential death. 
+
+# What We Propose
+Due to the current lack of robust driver attention models, our ECE 4180 team of Georgia Tech students: Harrison Banh, Kristyn DiGiovanni, & David Schnelle propose Project Test Drive, a driver retention system built using an mbed microprocessor that actively tries to measure driver attention in an non-invasive manner without the use of cameras and other devices that could impact a driver's privacy.     
