@@ -1,1 +1,2 @@
-Welcome to the Project-Test-Drive wiki!
+# Purpose
+With self driving cars and autonomous vehicles becoming more and more of a reality, many consumers and companies are finding out that a seamless experience does not exist yet. That is, the AI algorithms used to power many autonomous systems, have yet to be perfected. However, there is a new concern for autonomous vehicle companies besides AI imperfection. After realizing that some driver attention is required to operate an autonomous vehicle, many companies have tried to add in countermeasures to ensure that in case there is a malfunction with the AI, a driver can quickly step in and take the reins.  
